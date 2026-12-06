@@ -1,0 +1,26 @@
+
+{
+  "format_version": 2,
+  "header": {
+    "name": "Java Armor Animation BP",
+    "description": "Detects armor equipment changes",
+    "uuid": "9cbe7a11-4d38-4c68-9a1d-2c6a9d8f7310",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b37d8c21-8a65-4a32-9e15-6f1c3b8d9204",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ]
+}

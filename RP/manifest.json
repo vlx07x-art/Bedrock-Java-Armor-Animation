@@ -1,0 +1,18 @@
+
+{
+  "format_version": 2,
+  "header": {
+    "name": "Java Armor Animation RP",
+    "description": "Java-style armor equip animations",
+    "uuid": "e52f9d81-2a74-4c63-bb91-8f1e6a3d5207",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "f63a8e92-3b85-4d74-ac02-9e2f7b4c6318",
+      "version": [1, 0, 0]
+    }
+  ]
+}
